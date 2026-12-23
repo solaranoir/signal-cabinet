@@ -1,0 +1,14 @@
+{
+  "name": "signal-cabinet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Signal Cabinet — a quiet archival cabinet of short field recordings, shortwave radio static, foghorns, pine wind, and atmospheric audio specimens.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

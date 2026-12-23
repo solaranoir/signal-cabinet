@@ -1,0 +1,55 @@
+{
+  "title": "Solara Signal Cabinet",
+  "kicker": "FIELD AUDIO & SHORTWAVE ARCHIVE · EST. 2026",
+  "subtitle": "A quiet cabinet of short field recordings, 40m grey-line CW, marine foghorns, pine wind, and atmospheric sound plates—ready to layer while writing or link inside the Digital Garden.",
+  "author": "solaranoir",
+  "siteUrl": "https://solaranoir.github.io/signal-cabinet",
+  "repository": {
+    "owner": "solaranoir",
+    "name": "signal-cabinet",
+    "branch": "main"
+  },
+  "ecosystem": {
+    "radio": {
+      "label": "Solara Radio Network",
+      "url": "https://solararadio.netlify.app/"
+    },
+    "garden": {
+      "label": "Solara Field Garden",
+      "url": "https://solaranoir.github.io/digital-garden/",
+      "repoUrl": "https://github.com/solaranoir/digital-garden"
+    },
+    "yearbook": {
+      "label": "Interactive Yearbook",
+      "url": "https://solaranoir.github.io/interactive-yearbook/"
+    }
+  },
+  "heroImage": "./assets/signal_cabinet_hero.jpg",
+  "heroCaption": "Plate II · Field recorder & waveforms",
+  "drawers": [
+    {
+      "id": "shortwave",
+      "name": "Shortwave & HF",
+      "description": "40m QRP CW, WWV time signals, ionospheric QSB fade, and marine weatherfax.",
+      "color": "#ec935e"
+    },
+    {
+      "id": "coastal",
+      "name": "Coastal & Maritime",
+      "description": "Ferry crossings, diaphone foghorns, harbor swells, and salt-air acoustics.",
+      "color": "#5fb0b7"
+    },
+    {
+      "id": "ridge",
+      "name": "Ridge & Forest",
+      "description": "High-elevation pine wind, trail footsteps, and twilight mountain quiet.",
+      "color": "#a3b68d"
+    },
+    {
+      "id": "shelter",
+      "name": "Rain & Shelter",
+      "description": "Rain on tent canvas, creek beds, cabin woodstoves, and steady background washes.",
+      "color": "#f2c79d"
+    }
+  ]
+}

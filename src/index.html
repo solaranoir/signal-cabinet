@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solara Signal Cabinet</title>
+  <meta
+    name="description"
+    content="A quiet archival cabinet of short field recordings, 40m grey-line CW, marine foghorns, pine wind, and atmospheric audio plates with ambient layering and Digital Garden links."
+  />
+  <link rel="alternate" type="application/rss+xml" title="Solara Signal Cabinet RSS" href="./rss.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,300..500&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1d29' stroke='%2324666d' stroke-width='1.5'/%3E%3Cpath d='M5 16h3l2.5-6 3.5 12 3.5-9 2.5 5 2-2h5' stroke='%23ec935e' stroke-width='1.9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Sticky Solara Masthead -->
+    <header class="masthead" role="banner">
+      <div class="masthead-inner">
+        <a href="#/" class="brand-lockup" id="nav-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12h3l2.5-6 3 12 3-9 2.5 5 2-2h4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" id="masthead-title">Solara Signal Cabinet</span>
+            <span class="brand-kicker" id="masthead-kicker">FIELD AUDIO &amp; SHORTWAVE ARCHIVE</span>
+          </span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#/" class="nav-link" data-route="home" id="nav-home">Cabinet</a>
+          <a href="#/mixer" class="nav-link" data-route="mixer" id="nav-mixer">Mix Bench</a>
+          <a href="#/studio" class="nav-link" data-route="studio" id="nav-studio">Add Clip</a>
+          <a href="#/about" class="nav-link" data-route="about" id="nav-about">About</a>
+        </nav>
+
+        <div class="masthead-actions">
+          <button id="btn-random-signal" class="btn btn-sage-pill" type="button" title="Play a random specimen">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <span class="btn-label">Tune Random</span>
+          </button>
+
+          <button id="btn-theme-toggle" class="btn btn-icon" type="button" aria-label="Switch Solara Midnight / Daylight Paper theme" title="Switch theme">
+            <svg id="icon-theme" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Stage -->
+    <main id="main-stage" class="main-stage" tabindex="-1">
+      <div class="loading-folio">Opening archival signal drawers…</div>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-brand" id="footer-title">Solara Signal Cabinet</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <span id="footer-stats">Archival audio plates &amp; ambient layers</span>
+        </div>
+        <div class="footer-links">
+          <a href="./rss.xml" class="footer-link" target="_blank" rel="noopener noreferrer">RSS Feed</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://solaranoir.github.io/digital-garden/" class="footer-link" target="_blank" rel="noopener noreferrer">Field Garden ↗</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://solararadio.netlify.app/" class="footer-link" target="_blank" rel="noopener noreferrer">Solara Radio ↗</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://solaranoir.github.io/interactive-yearbook/" class="footer-link" target="_blank" rel="noopener noreferrer">Yearbook ↗</a>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="https://github.com/solaranoir/signal-cabinet" class="footer-link" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Persistent Bottom Transport Deck -->
+  <div id="transport-deck" class="transport-deck hidden" role="region" aria-label="Active audio player">
+    <div class="transport-inner">
+      <div class="transport-info">
+        <button id="deck-play" class="play-circle play-circle-sm" type="button" aria-label="Play or pause">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        </button>
+        <div class="transport-titles">
+          <a id="deck-title" href="#/" class="transport-title">No specimen selected</a>
+          <span id="deck-sub" class="transport-sub">—</span>
+        </div>
+      </div>
+
+      <div class="transport-scrub">
+        <span id="deck-cur" class="mono-time">0:00</span>
+        <input id="deck-range" class="range-slider" type="range" min="0" max="1000" value="0" aria-label="Playback position" />
+        <span id="deck-dur" class="mono-time">0:00</span>
+      </div>
+
+      <div class="transport-right">
+        <button id="deck-loop" class="btn btn-sm btn-ghost" type="button" aria-pressed="false" title="Toggle loop">Loop</button>
+        <label class="volume-wrap" aria-label="Volume">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <input id="deck-volume" class="range-slider volume-slider" type="range" min="0" max="100" value="85" />
+        </label>
+        <button id="deck-close" class="btn btn-sm btn-ghost" type="button" aria-label="Stop and hide player">×</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "40m-greyline-cw-fade",
+    "catalogNo": "SC-01",
+    "title": "40m Grey-Line CW & Ionospheric Fade",
+    "drawer": "shortwave",
+    "audioFile": "40m-greyline-cw-fade.wav",
+    "recordedDate": "2026-11-19",
+    "location": "Granite Saddle Overlook, WA",
+    "coordinates": "47.448° N, 121.412° W",
+    "frequency": "7.030 MHz CW",
+    "gear": "QRP Transceiver · 17 ft Whip · Direct Line-Out",
+    "weather": "Clear twilight · 4 °C · SFI 112",
+    "tags": ["cw", "40m", "qrp", "grey-line", "morse"],
+    "notes": "Captured twenty minutes past sunset as the D-layer opened across the 40-meter QRP watering hole. Slow sinusoidal QSB fade carries a clean 14 WPM callsign (CQ DE SOLARA K) right above the band floor.",
+    "gardenNotes": [
+      { "slug": "portable-pota-antenna-experiments", "title": "Portable POTA Antenna Experiments" },
+      { "slug": "spark-file-textures-and-signals", "title": "Spark File — Textures & Signals" }
+    ]
+  },
+  {
+    "id": "puget-sound-diaphone-foghorn",
+    "catalogNo": "SC-02",
+    "title": "Puget Sound Diaphone Foghorn & Ferry Wake",
+    "drawer": "coastal",
+    "audioFile": "puget-sound-diaphone-foghorn.wav",
+    "recordedDate": "2026-10-14",
+    "location": "Bainbridge Crossing, Upper Deck",
+    "coordinates": "47.606° N, 122.410° W",
+    "frequency": "186 Hz → 140 Hz Acoustic",
+    "gear": "Handheld XY Stereo Recorder · Fur Windscreen",
+    "weather": "Dense marine advection fog · 9 °C",
+    "tags": ["ferry", "foghorn", "coast", "maritime", "atmosphere"],
+    "notes": "Two-tone diaphone blasts vibrating across pewter water before the headland lighthouse appeared out of the mist, layered over slow hull wash and morning ferry deck rumble.",
+    "gardenNotes": [
+      { "slug": "ferry-crossings-and-foghorns", "title": "Ferry Crossings & Foghorns" },
+      { "slug": "tidal-cartography-story-seed", "title": "Tidal Cartography (Story Seed)" }
+    ]
+  },
+  {
+    "id": "wwv-10mhz-midnight-ticks",
+    "catalogNo": "SC-03",
+    "title": "WWV 10.000 MHz Midnight Time Signal",
+    "drawer": "shortwave",
+    "audioFile": "wwv-10mhz-midnight-ticks.wav",
+    "recordedDate": "2026-11-04",
+    "location": "Backyard Porch · Longwire",
+    "coordinates": "47.621° N, 122.349° W",
+    "frequency": "10.000 MHz AM",
+    "gear": "Portable SDR · 12 m Balcony Wire",
+    "weather": "Crisp moonless night · Kp 1",
+    "tags": ["shortwave", "wwv", "time-signal", "sdr", "midnight"],
+    "notes": "Fort Collins standard time ticks arriving cleanly over the Rockies after midnight—steady quartz seconds punctuated by the top-of-minute tone and gentle upper-atmosphere shimmer.",
+    "gardenNotes": [
+      { "slug": "numbers-stations-and-shortwave-static", "title": "Numbers Stations & Shortwave Static" },
+      { "slug": "bortle-three-horizon-log", "title": "Bortle Three Horizon Log" }
+    ]
+  },
+  {
+    "id": "granite-ridge-pine-wind",
+    "catalogNo": "SC-04",
+    "title": "Granite Ridge Pine Wind at Dusk",
+    "drawer": "ridge",
+    "audioFile": "granite-ridge-pine-wind.wav",
+    "recordedDate": "2026-09-28",
+    "location": "North Cascade Ridge Loop (1,840 m)",
+    "coordinates": "48.512° N, 120.734° W",
+    "frequency": "Field Ambient · Wideband",
+    "gear": "Handheld XY Stereo Recorder · Mini Tripod",
+    "weather": "Dry autumn breeze · 7 °C · Bortle 3",
+    "tags": ["wind", "pines", "hiking", "ridge", "ambient"],
+    "notes": "Recorded while resting on a granite slab at mile six with a sleeping trail dog beside the pack. Slow valley drafts rise through subalpine fir and whisper across dry needles before stars come out.",
+    "gardenNotes": [
+      { "slug": "ridge-loops-and-elevation-rhythm", "title": "Ridge Loops & Elevation Rhythm" },
+      { "slug": "trail-packing-list-for-a-curious-dog", "title": "Trail Packing List for a Curious Dog" }
+    ]
+  },
+  {
+    "id": "rain-on-canvas-creek",
+    "catalogNo": "SC-05",
+    "title": "Rain on Canvas & Distant Creek",
+    "drawer": "shelter",
+    "audioFile": "rain-on-canvas-creek.wav",
+    "recordedDate": "2026-10-26",
+    "location": "Hoh Valley Cedar Camp",
+    "coordinates": "47.861° N, 123.935° W",
+    "frequency": "Field Ambient · Wideband",
+    "gear": "Handheld XY Recorder · Vestibule Suspension",
+    "weather": "Steady coastal drizzle · 8 °C",
+    "tags": ["rain", "tent", "creek", "shelter", "focus"],
+    "notes": "Soft drops tapping a taut vestibule awning above a low, steady cedar creek bed. Ideal baseline layer in the Ambient Mix Bench when paired with 40m static or shortwave ticks during late-night writing.",
+    "gardenNotes": [
+      { "slug": "commonplace-notes-on-pilgrim-at-tinker-creek", "title": "Commonplace Notes on Pilgrim at Tinker Creek" },
+      { "slug": "unreliable-field-journals", "title": "Unreliable Field Journals as Narrative Structure" }
+    ]
+  },
+  {
+    "id": "pacific-8682khz-weatherfax",
+    "catalogNo": "SC-06",
+    "title": "8.682 MHz Pacific Marine Weatherfax",
+    "drawer": "shortwave",
+    "audioFile": "pacific-8682khz-weatherfax.wav",
+    "recordedDate": "2026-12-03",
+    "location": "Pt. Reyes Coastal Signal Watch",
+    "coordinates": "38.046° N, 122.992° W",
+    "frequency": "8.682 MHz USB · 120 LPM",
+    "gear": "HF Receiver · Dipole · Audio Interface",
+    "weather": "Incoming Pacific low · Baro 1004 hPa",
+    "tags": ["wefax", "weatherfax", "shortwave", "maritime", "hf"],
+    "notes": "Point Reyes NMC broadcasting surface pressure isobars as slow 120-line-per-minute audio chirps between 1500 Hz and 2300 Hz—an analog fax machine floating across the Pacific ionosphere.",
+    "gardenNotes": [
+      { "slug": "numbers-stations-and-shortwave-static", "title": "Numbers Stations & Shortwave Static" },
+      { "slug": "tidal-cartography-story-seed", "title": "Tidal Cartography (Story Seed)" }
+    ]
+  }
+]
